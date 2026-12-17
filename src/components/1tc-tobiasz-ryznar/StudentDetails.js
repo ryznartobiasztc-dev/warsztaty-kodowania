@@ -23,7 +23,7 @@ export default function StudentDetails() {
         
         target="_blank"
         rel="noreferrer"
-        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-slate-700"
+        className="mt-6 ml-4 inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-slate-700"
       
       >
         Mój nauczyciel informatyki
